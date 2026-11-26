@@ -1,0 +1,11 @@
+{
+  "name": "makefun-worst-superpower-20261126",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Worst Superpower: a one-line entry for make.fun",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  }
+}
